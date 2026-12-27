@@ -1,6 +1,7 @@
 import React from 'react'
 
 export const Home = () => {
+    console.log('API URLs', import.meta.env.VITE_API_URL)
   return (
     <div>
         <h1>Smart Bazaar</h1>
