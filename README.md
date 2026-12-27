@@ -12,6 +12,7 @@ The repo is split into two top-level folders, one per process — each with its 
 ## Run locally
  
 (Completed in Chapter 2 — fill in after sub-chapter 2.16)
+Health check: http://localhost:5000/health
  
 ### API
 ```bash
