@@ -10,9 +10,14 @@ The repo is split into two top-level folders, one per process — each with its 
 - `client/` — React (Vite) frontend
  
 ## Run locally
+  
+Terminal 1 — API (port 5000):
+cd server && npm install && npm run dev
  
-(Completed in Chapter 2 — fill in after sub-chapter 2.16)
-Health check: http://localhost:5000/health
+Terminal 2 — Client (port 5173):
+cd client && npm install && npm run dev
+ 
+Open http://localhost:5173 — Home page should show API status ok.
  
 ### API
 ```bash
