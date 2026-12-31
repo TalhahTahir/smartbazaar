@@ -2,15 +2,16 @@ import dns from 'node:dns'
 dns.setServers(['1.1.1.1', '8.8.8.8'])
 import 'dotenv/config'
 import { config } from './shared/config.js'
-import { connectDB, disconnectDB } from './shared/db.js'
+import { connectDB } from './shared/db.js'
 
 import app from './app.js'
 
-const PORT = process.env.PORT || 5000
-
-await connectDB()
-await disconnectDB()
-
-app.listen(PORT, () => {
-    console.log(`Server is running on: ${PORT}`)
-})
+try {
+    await connectDB()
+    app.listen(config.port, () => {
+        console.log(`Server is running on: ${config.port}`)
+    })
+} catch (e) {
+console.error('Failed to start server: ', e)
+process.exit(1)    
+}

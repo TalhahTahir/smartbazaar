@@ -23,6 +23,9 @@ Open http://localhost:5173 — Home page should show API status ok.
 ```bash
 cd server && npm install && npm run dev
 ```
+Requires MongoDB running (or Atlas reachable)
+Requires server/.env with valid MONGODB_URI
+Server will not start if DB connection fails
 
 ## Environment setup
  
@@ -35,3 +38,4 @@ cp server/.env.example server/.env
  
 cp client/.env.example client/.env
 # Default VITE_API_URL=http://localhost:5000
+
