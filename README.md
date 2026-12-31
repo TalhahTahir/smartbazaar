@@ -39,3 +39,5 @@ cp server/.env.example server/.env
 cp client/.env.example client/.env
 # Default VITE_API_URL=http://localhost:5000
 
+Health check: GET http://localhost:5000/health
+Response includes `db: connected` when MongoDB is reachable.

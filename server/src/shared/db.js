@@ -19,3 +19,10 @@ export async function disconnectDB(){
         console.error("MongoDB disconnection failed: ", e.message)
     }    
 }
+
+export function isDBConnected(){
+    if (mongoose.connection.readyState === 1) {
+        return "Connected"
+    }
+    else return "Disconnected"
+}
