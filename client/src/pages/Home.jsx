@@ -36,7 +36,11 @@ export const Home = () => {
             }
             {
                 !loading && !err && data && (
-                    <p>status: {data.status}</p>
+                    <>
+                        <p>status: {data.status}</p>
+                        <p>DB: {data.db}</p>
+                    </>
+
                 )
             }
 
