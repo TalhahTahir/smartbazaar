@@ -22,3 +22,16 @@ Open http://localhost:5173 — Home page should show API status ok.
 ### API
 ```bash
 cd server && npm install && npm run dev
+```
+
+## Environment setup
+ 
+### Server
+ 
+cp server/.env.example server/.env
+# Edit server/.env — set MONGODB_URI to your local or Atlas connection string
+ 
+### Client
+ 
+cp client/.env.example client/.env
+# Default VITE_API_URL=http://localhost:5000
